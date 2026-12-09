@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{seo_title}}</title>
+<meta name="description" content="{{meta_description}}">
+<link rel="canonical" href="https://beatmypremium.com.au/{{slug}}/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{seo_title}}">
+<meta property="og:description" content="{{meta_description}}">
+<meta property="og:url" content="https://beatmypremium.com.au/{{slug}}/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/bmp-pages.css?v={{version}}">
+<script type="application/ld+json">{{jsonld}}</script>
+<!-- include:tracking --><!-- /include:tracking -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a href="/" class="brand" aria-label="Beat My Premium home">
+      <svg viewBox="0 0 48 48" width="36" height="36" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 10l14 10 14-10" stroke="#0A1C33" stroke-width="5"/><path d="M10 21l14 10 14-10" stroke="#D18E12" stroke-width="5"/><path d="M10 32l14 10 14-10" stroke="#F2B13B" stroke-width="5" opacity=".55"/></svg>
+      <span class="brand-name">Beat My <em>Premium</em></span>
+    </a>
+    <details class="pmenu">
+      <summary>Insurance</summary>
+      <div class="pmenu-list">{{nav_links}}<a href="/insurance/" class="pmenu-all">All insurance we arrange</a></div>
+    </details>
+    <a href="#enquire" class="btn btn-amber btn-sm">{{nav_cta}}</a>
+  </div>
+</header>
+<main id="main">
+{{body}}
+</main>
+<footer class="ftr">
+  <div class="wrap">
+    <div class="f-cols">
+      <div class="f-about"><span class="brand-name">Beat My <em>Premium</em></span><p>Send us your current policy or renewal notice. An authorised representative reviews it, approaches insurers and comes back to you. No obligation.</p></div>
+      <div class="f-col"><h4>Business insurance</h4>{{footer_business}}</div>
+      <div class="f-col"><h4>Property and home</h4>{{footer_property}}</div>
+      <div class="f-col"><h4>Beat My Premium</h4><a href="/">Home</a><a href="/insurance/">All insurance</a><a href="mailto:info@beatmypremium.com.au">info@beatmypremium.com.au</a></div>
+    </div>
+    <!-- include:footer-disclosure --><!-- /include:footer-disclosure -->
+    <!-- include:footer-bottom --><!-- /include:footer-bottom -->
+  </div>
+</footer>
+<script src="/assets/bmp-enquiry.js?v={{version}}" defer></script>
+</body>
+</html>

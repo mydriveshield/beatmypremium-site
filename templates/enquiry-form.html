@@ -1,0 +1,26 @@
+<section class="enq" id="enquire" aria-labelledby="enq-h">
+  <div class="enq-card">
+    <h2 id="enq-h">{{form_heading}}</h2>
+    <p class="enq-sub">Free, no obligation. An authorised representative replies within one business day, by the method you choose.</p>
+    <form class="bmp-enquiry" novalidate data-product="{{product_type}}">
+      <input type="hidden" name="productType" value="{{product_type}}">
+      <div class="row2"><label>First name *<input name="firstName" autocomplete="given-name" required></label><label>Last name *<input name="lastName" autocomplete="family-name" required></label></div>
+      <div class="row2"><label>Email *<input name="email" type="email" autocomplete="email" required></label><label>Mobile *<input name="phone" type="tel" autocomplete="tel" required placeholder="0412 345 678"></label></div>
+      {{company_field}}
+      <div class="row2"><label>Postcode *<input name="postcode" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" required></label><label>Renewal or start date<input name="renewalDate" type="date"></label></div>
+      <label>Current annual premium (if known)<input name="currentPremium" inputmode="decimal" placeholder="e.g. 2400"></label>
+      <label>{{message_label}}<textarea name="message" rows="4" placeholder="{{message_placeholder}}"></textarea></label>
+      <fieldset class="cm"><legend>How should we contact you? *</legend>
+        <label class="inl"><input type="radio" name="contactMethod" value="Phone call" required> Phone call</label>
+        <label class="inl"><input type="radio" name="contactMethod" value="Email"> Email</label>
+        <label class="inl"><input type="radio" name="contactMethod" value="SMS"> SMS</label>
+      </fieldset>
+      <label class="consent"><input type="checkbox" name="consent" required> <span class="consent-text">I ask Beat My Premium to contact me about this enquiry by the method I chose, and I consent to my details and documents being handled in line with the Privacy Policy. I can unsubscribe from follow-up emails and SMS at any time.</span></label>
+      <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <p class="enq-err" role="alert" hidden></p>
+      <button type="submit" class="btn btn-amber btn-block">Send my enquiry</button>
+      <p class="enq-docs">Got your renewal notice or schedule? Reply to our email with it attached, or send it to <a href="mailto:quotes@beatmypremium.com.au">quotes@beatmypremium.com.au</a>. Please do not send card or bank details.</p>
+    </form>
+    <div class="enq-ok" hidden><h3>Thanks, we have your enquiry</h3><p>An authorised representative will review it and contact you within one business day by the method you chose.</p></div>
+  </div>
+</section>
