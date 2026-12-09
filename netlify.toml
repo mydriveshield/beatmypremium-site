@@ -1,0 +1,17 @@
+# Netlify project: layden-ins-brokers. Deploys on every push to main.
+# Pages are committed already built (tools/build.py), so there is no build command.
+[build]
+  publish = "."
+  command = ""
+
+[[redirects]]
+  from = "/partials/*"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/tools/*"
+  to = "/404"
+  status = 404
+  force = true

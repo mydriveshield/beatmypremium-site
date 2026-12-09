@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 10l14 10 14-10" stroke="%230A1C33" stroke-width="5"/><path d="M10 21l14 10 14-10" stroke="%23D18E12" stroke-width="5"/><path d="M10 32l14 10 14-10" stroke="%23F2B13B" stroke-width="5" opacity=".55"/></svg>'>
+<title>Beat My Premium — Australia's Insurance Price Beaters</title>
+<meta name="description" content="We challenge any insurance quote. Beat My Premium shops every insurer in the market to find you cheaper cover — or we tell you why you can't do better. Car, business, truck, construction and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700" rel="stylesheet">
+<style>
+:root{
+  --navy:#0A1C33; --navy2:#12294a; --ink:#2A3648;
+  --green:#E8A020; --green-dark:#B97A0A; --green-soft:#FBF3E2; --green-line:#EFD9AC;
+  --amber:#E8A020; --amber-deep:#D18E12;
+  --bg:#FDFBF7; --bg-soft:#F7F3EA; --border:#E9E2D4;
+  --gray-400:#9A937F; --gray-500:#6E6754; --gray-700:#3E4A5E;
+  --r:20px; --r-sm:14px;
+  --shadow:0 14px 44px rgba(31,26,12,.10); --shadow-sm:0 3px 14px rgba(31,26,12,.06);
+}
+h1,h2,.brand-name{font-family:'Fraunces',Georgia,serif}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
+img{max-width:100%}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.pad{padding:88px 0}
+.eyebrow{display:inline-block;font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--green-dark);background:var(--green-soft);border:1px solid var(--green-line);padding:6px 14px;border-radius:100px}
+.sec-head{text-align:center;max-width:760px;margin:0 auto 52px}
+.sec-head h2{font-size:clamp(28px,3.4vw,40px);font-weight:600;letter-spacing:-.4px;color:var(--navy);margin-top:14px}
+.sec-head .lead{font-size:17px;color:var(--gray-500);margin-top:14px}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:800;font-size:15.5px;text-decoration:none;border:none;cursor:pointer;border-radius:12px;padding:15px 30px;transition:all .2s;letter-spacing:-.2px}
+.btn-green{background:linear-gradient(135deg,#F2B13B,#DD9712);color:var(--navy);box-shadow:0 6px 20px rgba(216,152,25,.30)}
+.btn-green:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(216,152,25,.42)}
+.btn-ghost{background:#fff;color:var(--navy);border:1.5px solid var(--border)}
+.btn-ghost:hover{border-color:var(--navy);background:var(--bg-soft)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy2);transform:translateY(-2px)}
+/* nav */
+nav{position:sticky;top:0;z-index:100;background:rgba(253,251,247,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-in{max-width:1160px;margin:0 auto;padding:0 24px;height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none}
+.brand-mark{width:42px;height:42px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.brand-text{line-height:1.15}
+.brand-name{font-size:18px;font-weight:800;letter-spacing:-.4px;color:var(--navy)}
+.brand-name em{font-style:italic;color:var(--amber-deep)}
+.brand-tag{font-size:10.5px;font-weight:600;letter-spacing:.4px;color:var(--gray-400);text-transform:uppercase}
+.nav-links{display:flex;align-items:center;gap:26px;list-style:none}
+.nav-links>li>a{color:var(--gray-700);text-decoration:none;font-size:14.5px;font-weight:600;transition:color .2s}
+.nav-links>li>a:hover{color:var(--green-dark)}
+.dropdown{position:relative}
+.dropdown-menu{display:none;position:absolute;top:calc(100% + 10px);left:-14px;background:#fff;border:1px solid var(--border);border-radius:var(--r-sm);padding:8px 0;min-width:240px;box-shadow:var(--shadow);z-index:200}
+.dropdown:hover .dropdown-menu{display:block}
+.dropdown-menu a{display:block;padding:9px 18px;font-size:14px;color:var(--gray-700);text-decoration:none}
+.dropdown-menu a:hover{background:var(--green-soft);color:var(--green-dark)}
+.btn-nav{padding:11px 22px;font-size:14px}
+.nav-toggle{display:none;background:none;border:none;color:var(--navy);cursor:pointer;padding:6px}
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#F7F1E4 0%,#FDFBF7 100%);padding:80px 0 72px}
+.hero::before{content:'';position:absolute;top:-220px;right:-160px;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(232,160,32,.14),transparent 65%);pointer-events:none}
+.hero-in{max-width:1160px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;position:relative}
+.hero h1{font-size:clamp(40px,4.9vw,60px);font-weight:600;line-height:1.05;letter-spacing:-1px;color:var(--navy);margin:22px 0 18px}
+.hero h1 .g{color:var(--amber-deep);font-style:italic}
+.hero-sub{font-size:18px;color:var(--gray-500);max-width:500px;margin-bottom:30px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:26px}
+.hero-trust{display:flex;gap:18px;flex-wrap:wrap;font-size:13.5px;font-weight:600;color:var(--gray-500)}
+.hero-trust span{display:inline-flex;align-items:center;gap:7px}
+.hero-trust svg{color:var(--green);flex-shrink:0}
+/* savings card */
+.save-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);box-shadow:var(--shadow);padding:26px}
+.save-card .cap{font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--green-dark);margin-bottom:14px}
+.save-row{display:grid;grid-template-columns:1fr auto auto auto;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid var(--border);font-size:13.5px}
+.save-row:last-child{border-bottom:none}
+.save-row .k{color:var(--gray-700);font-weight:600}
+.save-row .was{color:#E11D48;text-decoration:line-through;font-weight:600}
+.save-row .now{color:var(--navy);font-weight:800}
+.save-row .chip{background:var(--green-soft);color:var(--green-dark);border:1px solid var(--green-line);font-size:11px;font-weight:800;padding:3px 9px;border-radius:100px;white-space:nowrap}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.stat{background:#fff;border:1px solid var(--border);border-radius:var(--r-sm);box-shadow:var(--shadow-sm);padding:16px 12px;text-align:center}
+.stat .n{font-size:21px;font-weight:900;color:var(--green-dark);letter-spacing:-.5px}
+.stat .l{font-size:11.5px;color:var(--gray-500);font-weight:600;margin-top:2px}
+/* licence strip */
+.lic{background:var(--navy);color:#C9D6EC;font-size:13px;text-align:center;padding:12px 24px}
+.lic b{color:#fff}
+/* how */
+.how-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.how{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:28px 24px;box-shadow:var(--shadow-sm)}
+.how .num{width:42px;height:42px;border-radius:50%;background:var(--navy);color:#F2B13B;font-weight:900;font-size:17px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.how h3{font-size:16.5px;font-weight:800;color:var(--navy);margin-bottom:8px}
+.how p{font-size:14px;color:var(--gray-500)}
+/* products */
+#products{background:var(--bg-soft)}
+.prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pcard{position:relative;background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:28px;box-shadow:var(--shadow-sm);transition:all .25s;display:flex;flex-direction:column}
+.pcard:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--green-line)}
+.pcard.featured{border:1.5px solid var(--green);box-shadow:0 8px 30px rgba(0,166,81,.13)}
+.p-badge{position:absolute;top:18px;right:18px;background:var(--navy);color:#F2B13B;font-size:10px;font-weight:900;letter-spacing:.8px;padding:4px 11px;border-radius:100px}
+.p-icon{width:52px;height:52px;border-radius:14px;background:var(--green-soft);border:1px solid var(--green-line);display:flex;align-items:center;justify-content:center;color:var(--green-dark);margin-bottom:16px}
+.p-icon svg{width:26px;height:26px}
+.pcard h3{font-size:18px;font-weight:800;color:var(--navy);margin-bottom:8px}
+.pcard>p{font-size:14px;color:var(--gray-500);margin-bottom:14px}
+.covers{list-style:none;margin-bottom:18px}
+.covers li{display:flex;gap:9px;align-items:flex-start;font-size:13.5px;color:var(--gray-700);padding:3.5px 0}
+.covers li::before{content:'✓';color:var(--green);font-weight:800;flex-shrink:0}
+.p-cta{margin-top:auto;display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:800;color:var(--green-dark);text-decoration:none;border:1.5px solid var(--green-line);border-radius:10px;padding:10px 16px;transition:all .2s;align-self:flex-start}
+.p-cta:hover{background:var(--green-soft);border-color:var(--green)}
+.p-note{font-size:12px;color:var(--gray-400);border-top:1px solid var(--border);padding-top:10px;margin-bottom:14px}
+/* crosssell */
+.cross{margin-top:28px;background:#fff;border:1px solid var(--border);border-radius:var(--r);box-shadow:var(--shadow-sm);padding:28px 32px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.cross .cs-badge{display:inline-block;font-size:10.5px;font-weight:900;letter-spacing:1px;color:#B45309;background:#FEF3C7;border:1px solid #FDE68A;padding:4px 11px;border-radius:100px;margin-bottom:10px}
+.cross h3{font-size:19px;font-weight:800;color:var(--navy)}
+.cross p{font-size:14px;color:var(--gray-500);max-width:560px}
+/* challenge band */
+.band{background:linear-gradient(120deg,var(--navy) 0%,var(--navy2) 100%);border-radius:var(--r);padding:56px 48px;text-align:center;color:#fff;position:relative;overflow:hidden}
+.band::before{content:'';position:absolute;top:-120px;right:-80px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(0,178,90,.25),transparent 65%)}
+.band h2{font-size:clamp(26px,3vw,36px);font-weight:800;letter-spacing:-.7px;position:relative}
+.band p{color:#C9D6EC;max-width:620px;margin:14px auto 26px;position:relative}
+.band .sub{font-size:12.5px;color:#8FA3C4;margin-top:16px;position:relative}
+/* why */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.why{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:28px;box-shadow:var(--shadow-sm)}
+.why .w-icon{width:48px;height:48px;border-radius:13px;background:var(--green-soft);border:1px solid var(--green-line);display:flex;align-items:center;justify-content:center;color:var(--green-dark);margin-bottom:14px}
+.why .w-icon svg{width:23px;height:23px}
+.why h3{font-size:16.5px;font-weight:800;color:var(--navy);margin-bottom:7px}
+.why p{font-size:14px;color:var(--gray-500)}
+/* faq */
+#faq{background:var(--bg-soft)}
+.faq-list{max-width:820px;margin:0 auto;display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--border);border-radius:var(--r-sm);overflow:hidden;box-shadow:var(--shadow-sm)}
+.faq-q{width:100%;background:none;border:none;text-align:left;padding:19px 22px;font-family:inherit;font-size:15.5px;font-weight:700;color:var(--navy);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.faq-icon{color:var(--green-dark);font-size:20px;font-weight:800;transition:transform .25s;flex-shrink:0}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 22px;font-size:14.5px;color:var(--gray-500)}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:20px}
+.faq-item.open .faq-icon{transform:rotate(45deg)}
+/* quote */
+.quote-in{max-width:1160px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+.quote-left h2{font-size:clamp(28px,3.2vw,38px);font-weight:800;letter-spacing:-.8px;color:var(--navy);margin:16px 0 14px}
+.quote-left h2 em{font-style:normal;color:var(--green-dark)}
+.quote-left>p{color:var(--gray-500);margin-bottom:30px}
+.c-item{display:flex;align-items:center;gap:14px;padding:13px 0}
+.c-icon{width:44px;height:44px;border-radius:12px;background:var(--green-soft);border:1px solid var(--green-line);display:flex;align-items:center;justify-content:center;color:var(--green-dark);flex-shrink:0}
+.c-icon svg{width:20px;height:20px}
+.c-label{font-size:11.5px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--gray-400)}
+.c-value{font-size:15.5px;font-weight:700;color:var(--navy)}
+.c-value a{text-decoration:none;color:var(--navy)}
+.c-value a:hover{color:var(--green-dark)}
+.qform{background:#fff;border:1px solid var(--border);border-radius:var(--r);box-shadow:var(--shadow);padding:34px}
+.qform h3{font-size:21px;font-weight:800;color:var(--navy)}
+.form-sub{font-size:13px;color:var(--gray-500);margin:6px 0 22px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fg{margin-bottom:14px}
+.fg label{display:block;font-size:12.5px;font-weight:700;color:var(--gray-700);margin-bottom:6px}
+.fg input,.fg select,.fg textarea{width:100%;padding:12px 14px;border:1.5px solid var(--border);border-radius:10px;font-family:inherit;font-size:14.5px;color:var(--ink);background:#fff;transition:border .2s}
+.fg input:focus,.fg select:focus,.fg textarea:focus{outline:none;border-color:var(--green)}
+.fg textarea{min-height:96px;resize:vertical}
+.fg input[type=file]{padding:10px 12px;font-size:13.5px;background:var(--cream,#FBF8F1);border-style:dashed;cursor:pointer}
+.fg .fhint{font-size:11.5px;color:var(--gray-400);margin-top:6px;line-height:1.45}
+.fg .flist{font-size:12.5px;color:var(--gray-700);margin-top:6px}
+.msg-btn{display:inline-block;margin-top:2px;padding:8px 14px;border-radius:9px;border:1.5px solid var(--green-line);background:var(--green-soft);color:var(--navy);font-weight:700;font-size:14px;cursor:pointer;font-family:inherit}
+.msg-btn:hover{border-color:var(--green)}
+.mmodal{position:fixed;inset:0;background:rgba(10,28,51,.55);display:none;align-items:flex-start;justify-content:center;z-index:1000;overflow-y:auto;padding:24px 16px}
+.mmodal.open{display:flex}
+.mbox{background:#fff;border-radius:18px;max-width:560px;width:100%;padding:26px 24px;box-shadow:0 20px 60px rgba(0,0,0,.25);position:relative}
+.mbox h3{font-size:22px;color:var(--navy);margin:0 0 4px}
+.mbox .msub{font-size:13.5px;color:var(--gray-400);margin-bottom:16px;line-height:1.5}
+.mclose{position:absolute;top:12px;right:14px;background:none;border:none;font-size:26px;line-height:1;color:var(--gray-400);cursor:pointer}
+.mbox textarea{min-height:150px}
+.mhp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+body.mlock{overflow:hidden}
+.btn-submit{width:100%;justify-content:center;margin-top:6px}
+.form-error{display:none;color:#DC2626;font-size:13.5px;margin-top:12px;font-weight:600}
+.form-success{display:none;text-align:center;padding:34px 10px}
+.form-success h4{font-size:20px;font-weight:800;color:var(--navy);margin:12px 0 8px}
+.form-success p{font-size:14.5px;color:var(--gray-500)}
+.form-fine{font-size:11.5px;color:var(--gray-400);margin-top:12px;text-align:center}
+/* footer */
+footer{background:var(--navy);color:#B9C7DE;margin-top:88px}
+.foot-comp{border-bottom:1px solid rgba(255,255,255,.1);padding:26px 24px;font-size:12px;line-height:1.7;color:#8FA3C4;max-width:1160px;margin:0 auto}
+.foot-comp strong{color:#C9D6EC}
+.foot-comp a{color:#F2B13B}
+.foot-main{max-width:1160px;margin:0 auto;padding:48px 24px;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}
+.foot-main h4{color:#fff;font-size:13.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;margin-bottom:14px}
+.foot-main ul{list-style:none}
+.foot-main li{margin-bottom:8px}
+.foot-main a{color:#B9C7DE;text-decoration:none;font-size:14px}
+.foot-main a:hover{color:#F2B13B}
+.foot-brand p{font-size:14px;margin-top:14px;max-width:300px}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding:20px 24px;max-width:1160px;margin:0 auto;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#8FA3C4}
+.foot-bottom a{color:#B9C7DE}
+.asset-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.asset{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;background:#fff;border:1px solid var(--border);border-radius:var(--r-sm);padding:24px 14px;text-decoration:none;box-shadow:var(--shadow-sm);transition:all .22s}
+.asset svg{width:30px;height:30px;fill:none;stroke:var(--amber-deep);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.asset b{font-size:14px;font-weight:700;color:var(--navy)}
+.asset:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--green-line)}
+/* responsive */
+@media(max-width:960px){
+  .hero-in{grid-template-columns:1fr;gap:40px}
+  .how-grid{grid-template-columns:repeat(2,1fr)}.asset-grid{grid-template-columns:repeat(3,1fr)}
+  .prod-grid,.why-grid{grid-template-columns:repeat(2,1fr)}
+  .quote-in{grid-template-columns:1fr}
+  .foot-main{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .pad{padding:64px 0}
+  .how-grid,.prod-grid,.why-grid{grid-template-columns:1fr}.asset-grid{grid-template-columns:repeat(2,1fr)}
+  .form-row{grid-template-columns:1fr}
+  .nav-links{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;border-bottom:1px solid var(--border);flex-direction:column;align-items:flex-start;padding:18px 24px;gap:16px;box-shadow:var(--shadow)}
+  nav.open .nav-links{display:flex}
+  .nav-toggle{display:block}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .band{padding:44px 24px}
+}
+</style>
+<!-- Google Ads conversion tracking -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18308478534"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18308478534');
+  gtag('config', 'AW-18516205833'); // Beat My Premium Google Ads account 606-358-8984 (Layden Advisory)
+
+  var BMP_TRACK = {
+    LABELS: {
+      quote_request: 'PH60CJOb9o4dEMbslJpE',
+      email_click:   'isZdCJab9o4dEMbslJpE'
+    }
+  };
+  function bmpTrack(name){
+    try{
+      var label = BMP_TRACK.LABELS[name];
+      if (label) gtag('event', 'conversion', { send_to: 'AW-18308478534/' + label });
+    }catch(e){}
+  }
+  (function(){
+    try{
+      var p = new URLSearchParams(location.search);
+      ['gclid','gbraid','wbraid','utm_source','utm_medium','utm_campaign','utm_term','utm_content'].forEach(function(k){
+        var v = p.get(k); if (v) sessionStorage.setItem('bmp_' + k, v);
+      });
+    }catch(e){}
+  })();
+  function bmpAttribution(){
+    var out = {};
+    try{
+      ['gclid','gbraid','wbraid','utm_source','utm_medium','utm_campaign','utm_term','utm_content'].forEach(function(k){
+        var v = sessionStorage.getItem('bmp_' + k); if (v) out[k] = v;
+      });
+    }catch(e){}
+    return out;
+  }
+</script>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="nav-in">
+    <a href="#" class="brand" aria-label="Beat My Premium">
+      <span class="brand-mark"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 10l14 10 14-10" stroke="#0A1C33" stroke-width="5"/><path d="M10 21l14 10 14-10" stroke="#D18E12" stroke-width="5"/><path d="M10 32l14 10 14-10" stroke="#F2B13B" stroke-width="5" opacity=".55"/></svg></span>
+      <span class="brand-text">
+        <span class="brand-name">Beat My <em>Premium</em></span><br>
+        <span class="brand-tag">Insurance Price Beaters</span>
+      </span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li class="dropdown">
+        <a href="#products">Products ▾</a>
+        <div class="dropdown-menu">
+          <a href="#car">Car Insurance</a>
+          <a href="#business">Business Insurance</a>
+          <a href="#retail">Retail Insurance</a>
+          <a href="#liability">Public &amp; Product Liability</a>
+          <a href="#pi">Professional Indemnity</a>
+          <a href="#truck">Truck Insurance</a>
+          <a href="#construction">Construction Insurance</a>
+          <a href="#buyers-agent">Buyers Agent Insurance</a>
+          <a href="#sports-club">Sports Club Insurance</a>
+          <a href="#medical">Medical Centre Insurance</a>
+          <a href="#truck-repairer">Truck Repairer Insurance</a>
+          <a href="#asset-finance">Asset Finance</a>
+        </div>
+      </li>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#quote" class="btn btn-green btn-nav">Beat My Premium →</a></li>
+    </ul>
+    <button class="nav-toggle" id="mobileToggle" aria-label="Menu"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-in">
+    <div>
+      <span class="eyebrow">Australia's Insurance Price Beaters</span>
+      <h1>We <span class="g">Beat</span> Any<br>Insurance <span class="g">Premium.</span></h1>
+      <p class="hero-sub">Show us your current policy. We shop every insurer in the market and work to find you cheaper cover — or we'll tell you straight why you're already getting the best deal.</p>
+      <div class="qs" style="background:#fff;border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow);padding:18px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:26px;max-width:560px">
+        <label for="qs-type" style="flex-basis:100%;font-size:12.5px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--gray-500)">What do you want to protect?</label>
+        <select id="qs-type" style="flex:1;min-width:220px;padding:13px 14px;border:1.5px solid var(--border);border-radius:11px;font-family:inherit;font-size:15px;color:var(--ink);background:#fff">
+          <option value="">— Choose your cover —</option>
+          <option>Car Insurance</option><option>Business Insurance</option><option>Retail Insurance</option>
+          <option>Public &amp; Product Liability</option><option>Professional Indemnity</option><option>Truck Insurance</option>
+          <option>Construction Insurance</option><option>Buyers Agent Insurance</option><option>Sports Club Insurance</option>
+          <option>Medical Centre Insurance</option><option>Truck Repairer Insurance</option><option>Asset Finance</option>
+          <option>Multiple / Not sure</option>
+        </select>
+        <button class="btn btn-green" id="qs-go" type="button" style="padding:13px 24px">Beat My Premium →</button>
+      </div>
+      <div class="hero-trust">
+        <span><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg> No obligation</span>
+        <span><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg> $0 to compare</span>
+        <span><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg> We work for you, not the insurer</span>
+      </div>
+    </div>
+    <div>
+      <div class="save-card">
+        <div class="cap">Recent savings for clients</div>
+        <div class="save-row"><span class="k">Business Liability · SME</span><span class="was">$4,200</span><span class="now">$2,890</span><span class="chip">SAVE $1,310</span></div>
+        <div class="save-row"><span class="k">Car Insurance · Comprehensive</span><span class="was">$1,840</span><span class="now">$1,190</span><span class="chip">SAVE $650</span></div>
+        <div class="save-row"><span class="k">Truck Insurance · Owner-driver</span><span class="was">$6,100</span><span class="now">$4,350</span><span class="chip">SAVE $1,750</span></div>
+        <div class="save-row"><span class="k">Prof. Indemnity · Consultant</span><span class="was">$3,200</span><span class="now">$2,100</span><span class="chip">SAVE $1,100</span></div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="n">12+</div><div class="l">Products Brokered</div></div>
+        <div class="stat"><div class="n">AFSL</div><div class="l">327131 Licensed</div></div>
+        <div class="stat"><div class="n">$0</div><div class="l">Cost to Compare</div></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="lic">A <b>Layden Insurance</b> brand · Authorised Representative of <b>United Insurance Group Pty Ltd</b> · AFSL <b>327131</b></div>
+
+<!-- HOW -->
+<section class="pad" id="how">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">How It Works</span>
+      <h2>Three Steps to a Cheaper Premium</h2>
+      <p class="lead">We do the shopping. You just tell us what you've got and what you need.</p>
+    </div>
+    <div class="how-grid">
+      <div class="how"><div class="num">1</div><h3>Tell Us Your Current Cover</h3><p>Share your existing policy or describe what you need. The more detail, the better the comparison.</p></div>
+      <div class="how"><div class="num">2</div><h3>We Shop Every Insurer</h3><p>Your broker accesses wholesale rates and markets that direct customers simply can't reach. We compare — you don't.</p></div>
+      <div class="how"><div class="num">3</div><h3>We Beat It or Tell You Why</h3><p>We come back with a better price, or we tell you honestly that you're already on the best deal. Either way, you win.</p></div>
+      <div class="how"><div class="num">4</div><h3>We Handle Everything</h3><p>Switch is seamless. Your broker manages the paperwork, cancellation, and ensures zero gap in cover.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ASSETS -->
+<section class="pad" id="assets" style="padding-bottom:40px">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Assets We Insure</span>
+      <h2>If It Has Value, We Can Place Cover For It.</h2>
+      <p class="lead">From the car in your driveway to the machinery on your site — we broker general insurance across the full range of personal and business assets.</p>
+    </div>
+    <div class="asset-grid">
+      <a href="#quote" class="asset" data-product="Car Insurance"><svg viewBox="0 0 24 24"><path d="M3 13l2-5h11l3 5M5 13h15v4h-2M5 17H4v-4"/><circle cx="8" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><b>Cars &amp; Vehicles</b></a>
+      <a href="#quote" class="asset" data-product="Truck Insurance"><svg viewBox="0 0 24 24"><path d="M2 6h11v10H2zM13 9h4l3 3v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="16" cy="18" r="2"/></svg><b>Trucks &amp; Fleet</b></a>
+      <a href="#quote" class="asset" data-product="Business Insurance"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 12h18"/></svg><b>Businesses &amp; Liability</b></a>
+      <a href="#quote" class="asset" data-product="Retail Insurance"><svg viewBox="0 0 24 24"><path d="M4 9l1-4h14l1 4M4 9v11h16V9M9 20v-6h6v6"/></svg><b>Shops &amp; Retail</b></a>
+      <a href="#quote" class="asset" data-product="Construction Insurance"><svg viewBox="0 0 24 24"><path d="M3 21h18M6 21V8l6-4v17M12 9h7v12M15 12h1M15 15h1M8 12h1"/></svg><b>Construction &amp; Trades</b></a>
+      <a href="#quote" class="asset" data-product="Construction Insurance"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3z"/></svg><b>Plant &amp; Equipment</b></a>
+      <a href="#quote" class="asset" data-product="Professional Indemnity"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 10h6M9 14h6M9 18h4"/></svg><b>Professional Services</b></a>
+      <a href="#quote" class="asset" data-product="Medical Centre Insurance"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M12 9v6M9 12h6"/></svg><b>Medical &amp; Health</b></a>
+      <a href="#quote" class="asset" data-product="Sports Club Insurance"><svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v6a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 5M17 6h3a3 3 0 0 1-3 5"/></svg><b>Clubs &amp; Venues</b></a>
+      <a href="#quote" class="asset" data-product="Buyers Agent Insurance"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 9.5V21h14V9.5M10 21v-6h4v6"/></svg><b>Property Professionals</b></a>
+      <a href="#quote" class="asset" data-product="Multiple / Not sure"><svg viewBox="0 0 24 24"><path d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11z"/><path d="M9 11.5l2 2 4-4"/></svg><b>Something Else</b></a>
+      <a href="#quote" class="asset" data-product="Asset Finance"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v12M15 9.5c0-1.4-1.3-2-3-2s-3 .6-3 2 1.2 1.8 3 2.2 3 .9 3 2.3-1.3 2-3 2-3-.6-3-2"/></svg><b>Asset Finance</b></a>
+    </div>
+    <p style="text-align:center;font-size:12.5px;color:var(--gray-400);margin-top:22px">Cover availability, eligibility, pricing and terms are subject to assessment, insurer approval and the relevant PDS and policy wording.</p>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="pad" id="products">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Our Products</span>
+      <h2>Every Type of Cover. Better Price.</h2>
+      <p class="lead">Personal, business, commercial — we broker across every major category and access insurers you can't reach directly.</p>
+    </div>
+    <div class="prod-grid">
+
+      <div class="pcard featured" id="car">
+        <div class="p-badge">POPULAR</div>
+        <div class="p-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13l2-5h11l3 5M5 13h15v4h-2M5 17H4v-4"/><circle cx="8" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
+        <h3>Car Insurance</h3>
+        <p>Personal vehicle cover at rates direct insurers won't offer you. We compare comprehensive, third party, and fire &amp; theft across the market.</p>
+        <ul class="covers">
+          <li>Comprehensive — at a price that beats your renewal</li>
+          <li>Third party property damage</li>
+          <li>Fire &amp; theft cover</li>
+          <li>New-for-old replacement &amp; hire car included</li>
+        </ul>
+        <a href="#quote" class="p-cta" data-product="Car Insurance">Beat My Car Premium →</a>
+      </div>
+
+      <div class="pcard" id="business">
+        <div class="p-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 12h18"/></svg></div>
+        <h3>Business Insurance</h3>
+        <p>We assess your business and negotiate across insurers to find cover that fits your actual risk — not a generic package.</p>
+        <ul class="covers">
+          <li>General liability insurance</li>
+          <li>Business interruption cover</li>
+          <li>Employee insurance policies</li>
+        </ul>
+        <a href="#quote" class="p-cta" data-product="Business Insurance">Get a Better Quote →</a>
+      </div>
+
+      <div class="pcard" id="retail">
+        <div class="p-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9l1-4h14l1 4M4 9v11h16V9M4 9h16M9 20v-6h6v6"/></svg></div>
+        <h3>Retail Insurance</h3>
+        <p>Protect your store, stock, and livelihood. We find retail packages that cover what matters without the fluff.</p>
+        <ul class="covers">
+          <li>Liability — customer injury &amp; legal costs</li>
+          <li>Commercial property &amp; stock</li>
+          <li>Business income if you can't trade</li>
+        </ul>
+        <a href="#quote" class="p-cta" data-product="Retail Insurance">Get a Better Quote →</a>
+      </div>
+
+      <div class="pcard" id="liability">
+        <div class="p-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M4 7h16M6 7l-3 6a3.5 3.5 0 0 0 7 0L7 7M17 7l-3 6a3.5 3.5 0 0 0 7 0l-3-6M8 21h8"/></svg></div>
+        <h3>Public &amp; Product Liability</h3>
+        <p>Third-party injury, property damage, and product harm claims can be ruinous. We find you solid cover for less.</p>
+        <ul class="covers">
+          <li>Public liability — injury at your premises</li>
+          <li>Product liability — harm from your products</li>
+          <li>Legal defence costs included</li>
+        </ul>
+        <a href="#quote" class="p-cta" data-product="Public &amp; Product Liability">Get a Better Quote →</a>
+      </div>
+
+      <div class="pcard" id="pi">
+        <div class="p-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2M9 10h6M9 14h6M9 18h4"/></svg></div>
+        <h3>Professional Indemnity</h3>
+        <p>Required for most licensed professionals. We find the minimum required cover at the lowest market rate.</p>
+        <ul class="covers">
+          <li>Negligent advice or errors claims</li>
+          <li>Legal defence &amp; compensation costs</li>
+          <li>Tailored to your profession &amp; turnover</li>
+        </ul>
+        <a href="#quote" class="p-cta" data-product="Professional Indemnity">Get a Better Quote →</a>
+      </div>
+
+      <div class="pcard" id="truck">
+        <div class="p-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h11v10H2zM13 9h4l3 3v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="16" cy="18" r="2"/></svg></div>
+        <h3>Truck Insurance</h3>
+        <p>Specialist commercial truck rates that most brokers don't access. Covers all vehicle types and cargo categories.</p>
+        <ul class="covers">
+          <li>Motor coverage — loss, damage, theft</li>
+          <li>Roadside assistance 24/7</li>
+          <li>Downtime payments while off-road</li>
+          <li>Goods in transit &amp; work tools</li>
+        </ul>
+        <a href="#quote" class="p-cta" data-product="Truck Insurance">Get a Better Quote →</a>
+      </div>
+
+      <div class="pcard" id="construction">
+        <div class="p-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M6 21V8l6-4v17M12 9h7v12M15 12h1M15 15h1M8 9h1M8 12h1M8 15h1"/></svg></div>
+        <h3>Construction Insurance</h3>
+        <p>From contract works to site liability — we find builders and contractors the right package at a competitive price.</p>
+        <ul class="covers">
+          <li>Contract works — material damage during build</li>
+          <li>Public &amp; product liability on-site</li>
+          <li>Plant, equipment &amp; machinery cover</li>
+        </ul>
+        <a href="#quote" class="p-cta" data-product="Construction Insurance">Get a Better Quote →</a>
+      </div>
+
+      <div class="pcard" id="buyers-agent">
+        <div class="p-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7M5 9.5V21h14V9.5M10 21v-6h4v6"/></svg></div>
+        <h3>Buyers Agent Insurance</h3>
+        <p>Your tools, vehicle, and professional advice all carry risk. We wrap it into one competitive policy.</p>
+        <ul class="covers">
+          <li>Business vehicle — viewings &amp; inspections</li>
+          <li>Devices, laptops &amp; tools of trade</li>
+          <li>Professional indemnity for advice given</li>
+        </ul>
+        <a href="#quote" class="p-cta" data-product="Buyers Agent Insurance">Get a Better Quote →</a>
+      </div>
+
+      <div class="pcard" id="sports-club">
+        <div class="p-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v6a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 5M17 6h3a3 3 0 0 1-3 5"/></svg></div>
+        <h3>Sports Club Insurance</h3>
+        <p>Licensed sports clubs need specific cover. We find the right package protecting members, volunteers, and your venue.</p>
+        <ul class="covers">
+          <li>Member &amp; volunteer personal accident</li>
+          <li>Public &amp; product liability</li>
+          <li>Liquor liability for licensed venues</li>
+        </ul>
+        <a href="#quote" class="p-cta" data-product="Sports Club Insurance">Get a Better Quote →</a>
+      </div>
+
+      <div class="pcard" id="medical">
+        <div class="p-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M12 9v6M9 12h6M9 5V3h6v2"/></svg></div>
+        <h3>Medical Centre Insurance</h3>
+        <p>GPs and medical centres need multiple policies bundled correctly. We manage the full suite and find you savings.</p>
+        <ul class="covers">
+          <li>Medical malpractice / professional indemnity</li>
+          <li>Public liability for patients on premises</li>
+          <li>Cyber liability — patient record breaches</li>
+        </ul>
+        <a href="#quote" class="p-cta" data-product="Medical Centre Insurance">Get a Better Quote →</a>
+      </div>
+
+      <div class="pcard" id="truck-repairer">
+        <div class="p-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3z"/></svg></div>
+        <h3>Truck Repairer Insurance</h3>
+        <p>Workshop and mobile truck repairers face unique risks. We find the specialist cover at rates general brokers miss.</p>
+        <ul class="covers">
+          <li>Bailee liability — customer vehicles in your care</li>
+          <li>Tools &amp; equipment cover</li>
+          <li>Premises &amp; public liability</li>
+        </ul>
+        <a href="#quote" class="p-cta" data-product="Truck Repairer Insurance">Get a Better Quote →</a>
+      </div>
+
+      <div class="pcard featured" id="asset-finance">
+        <div class="p-badge">NEW</div>
+        <div class="p-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 6v12M15 9.5c0-1.4-1.3-2-3-2s-3 .6-3 2 1.2 1.8 3 2.2 3 .9 3 2.3-1.3 2-3 2-3-.6-3-2"/></svg></div>
+        <h3>Asset Finance</h3>
+        <p>Funding for vehicles, equipment, and business assets. We refer you to our finance partner <strong style="color:var(--green-dark)">Lendhouse</strong> who brokers across multiple lenders to secure the best rate and terms for you.</p>
+        <ul class="covers">
+          <li>Chattel mortgage &amp; finance lease</li>
+          <li>Commercial vehicle &amp; equipment finance</li>
+          <li>Novated lease &amp; fleet finance</li>
+          <li>Fast approvals — same-day in many cases</li>
+        </ul>
+        <p class="p-note">Asset finance services provided under <strong>Lendhouse</strong> licence. Send an enquiry and we'll have a finance specialist call you back.</p>
+        <a href="#quote" class="p-cta" data-product="Asset Finance">Request a Callback →</a>
+      </div>
+
+    </div>
+
+    <div class="cross">
+      <div>
+        <span class="cs-badge">PARTNER PRODUCT</span>
+        <h3>Need Vehicle Warranty or Roadside Assistance?</h3>
+        <p>MyDriveShield covers your car against mechanical breakdown. Backed by Integrity Car Care. Get a quote in 2 minutes.</p>
+      </div>
+      <a href="https://www.mydriveshield.com.au" target="_blank" rel="noopener" class="btn btn-navy">Visit MyDriveShield →</a>
+    </div>
+  </div>
+</section>
+
+<!-- CHALLENGE BAND -->
+<section class="pad">
+  <div class="wrap">
+    <div class="band">
+      <h2>Got a renewal notice? Send it to us.</h2>
+      <p>We'll come back with a better price or tell you honestly that you're already on the best deal in the market. Either way, you spend 2 minutes and lose nothing.</p>
+      <a href="#quote" class="btn btn-green">Challenge Us Now →</a>
+      <div class="sub">No obligation. Free comparison. We work for you, not the insurer.</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="pad" id="why" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Why a Broker Beats Going Direct</span>
+      <h2>What You Can't Get From an Insurer</h2>
+      <p class="lead">When you go direct to an insurer, you get one quote from one company. When you come to us, we access the entire market on your behalf.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why"><div class="w-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 4 5.6 4 9s-1.5 6.4-4 9c-2.5-2.6-4-5.6-4-9s1.5-6.4 4-9z"/></svg></div><h3>Wholesale Market Access</h3><p>We access rates and insurers that aren't available to the public. You simply can't get these prices going direct.</p></div>
+      <div class="why"><div class="w-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17l-4-4 4-4M3 13h13a5 5 0 0 0 0-10h-2M17 7l4 4-4 4M21 11H8a5 5 0 0 0 0 10h2"/></svg></div><h3>We Negotiate For You</h3><p>Insurers compete for your business when a broker is involved. That competition drives your premium down.</p></div>
+      <div class="why"><div class="w-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></div><h3>Right Cover, Not Oversold</h3><p>Insurers are incentivised to sell you more. We're incentivised to find you exactly what you need — nothing more.</p></div>
+      <div class="why"><div class="w-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></div><h3>We Handle Claims For You</h3><p>When you need to claim, we manage the entire process. No call centres, no being left on hold — your broker handles it.</p></div>
+      <div class="why"><div class="w-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.6-6.3M21 4v5h-5"/></svg></div><h3>Annual Renewal Review</h3><p>We check the market at every renewal. If someone is cheaper, we move you. If not, we tell you. You never overpay.</p></div>
+      <div class="why"><div class="w-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4.5 8-11V5l-8-3-8 3v6c0 6.5 8 11 8 11z"/><path d="M9 11.5l2 2 4-4"/></svg></div><h3>AFSL Licensed Advice</h3><p>We're Authorised Representatives under AFSL 327131. Our advice is regulated and documented.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="pad" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>Common Questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q">Can you really beat any insurance premium? <span class="faq-icon">+</span></button><div class="faq-a">In most cases, yes — because we access wholesale rates and markets the public can't reach. Where we can't beat the price, we'll tell you honestly and explain why. You never pay us anything to find out.</div></div>
+      <div class="faq-item"><button class="faq-q">How do you make money if the comparison is free? <span class="faq-icon">+</span></button><div class="faq-a">We earn a commission from the insurer when you take out a policy through us. This doesn't increase your premium — in fact it often decreases it because we negotiate volume rates. We're transparent about commissions before you commit.</div></div>
+      <div class="faq-item"><button class="faq-q">Will switching insurers leave a gap in my cover? <span class="faq-icon">+</span></button><div class="faq-a">No. We manage the transition so your new policy starts the moment your old one ends. We handle the cancellation and confirm the changeover — zero gap, zero stress.</div></div>
+      <div class="faq-item"><button class="faq-q">How is this different from an online comparison site? <span class="faq-icon">+</span></button><div class="faq-a">Comparison sites only show insurers who pay to be listed — usually 4–6 options. We access the entire wholesale market including Lloyd's of London syndicates and specialist underwriters that never appear on comparison sites. We also negotiate, whereas a website just displays prices.</div></div>
+      <div class="faq-item"><button class="faq-q">What is asset finance and can you help with it? <span class="faq-icon">+</span></button><div class="faq-a">Asset finance covers funding for vehicles, equipment, and business assets — things like chattel mortgages, finance leases, and commercial vehicle loans. We broker across multiple lenders to find the lowest rate. Note: credit products are subject to separate regulatory requirements.</div></div>
+      <div class="faq-item"><button class="faq-q">Are you licensed to give insurance advice in Australia? <span class="faq-icon">+</span></button><div class="faq-a">Yes. Beat My Premium operates as a trading name of Layden Insurance, which is an Authorised Representative of United Insurance Group Pty Ltd (AFSL 327131). All advice is regulated under the Corporations Act 2001.</div></div>
+      <div class="faq-item"><button class="faq-q">How quickly can I get cover? <span class="faq-icon">+</span></button><div class="faq-a">Standard products like car and business insurance can often be bound same-day. Complex or specialty risks (construction, medical) may take 1–3 business days while we approach specialist markets. We'll always give you a realistic timeline upfront.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="pad" id="quote">
+  <div class="quote-in">
+    <div class="quote-left">
+      <span class="eyebrow">Beat My Premium</span>
+      <h2>Send Us Your <em>Current Policy.</em> We'll Beat It.</h2>
+      <p>Fill in your details and tell us what you're currently paying. A broker will be in touch within one business day with a better quote — or an honest answer if you can't do better.</p>
+      <div class="c-item">
+        <div class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+        <div><div class="c-label">Send us a message or your documents</div><div class="c-value"><button type="button" class="msg-btn" data-open-msg>Write to us →</button></div></div>
+      </div>
+      <div class="c-item">
+        <div class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <div><div class="c-label">Response Time</div><div class="c-value">Within 1 business day</div></div>
+      </div>
+    </div>
+    <div class="qform">
+      <h3>Challenge Us to Beat It</h3>
+      <div class="form-sub">Free · No obligation · Reply within 1 business day</div>
+      <div id="formContent">
+        <div class="form-row">
+          <div class="fg"><label>First Name *</label><input type="text" id="firstName" placeholder="John" autocomplete="given-name" required></div>
+          <div class="fg"><label>Last Name *</label><input type="text" id="lastName" placeholder="Smith" autocomplete="family-name" required></div>
+        </div>
+        <div class="form-row">
+          <div class="fg"><label>Email *</label><input type="email" id="email" placeholder="john@email.com.au" autocomplete="email" required></div>
+          <div class="fg"><label>Phone *</label><input type="tel" id="phone" placeholder="0400 000 000" autocomplete="tel" required></div>
+        </div>
+        <div class="fg"><label>Business / Company Name</label><input type="text" id="company" placeholder="Acme Pty Ltd (leave blank for personal)"></div>
+        <div class="fg"><label>Insurance / Finance Type *</label>
+          <select id="productType" required>
+            <option value="">— What do you need covered? —</option>
+            <option>Car Insurance</option>
+            <option>Business Insurance</option>
+            <option>Retail Insurance</option>
+            <option>Public &amp; Product Liability</option>
+            <option>Professional Indemnity</option>
+            <option>Truck Insurance</option>
+            <option>Construction Insurance</option>
+            <option>Buyers Agent Insurance</option>
+            <option>Sports Club Insurance</option>
+            <option>Medical Centre Insurance</option>
+            <option>Truck Repairer Insurance</option>
+            <option>Asset Finance</option>
+            <option>Multiple / Not sure</option>
+          </select>
+        </div>
+        <div class="fg"><label>Current Annual Premium (if known)</label><input type="text" id="currentPremium" placeholder="e.g. $3,200 per year"></div>
+        <div class="fg"><label>Tell us about your current cover or what you need</label><textarea id="message" placeholder="e.g. I'm currently with NRMA paying $1,840/year for comprehensive car insurance on a 2021 Toyota Camry. I'm looking for the same level of cover for less..."></textarea></div>
+        <div class="fg"><label for="policyFiles">Upload your current policy or renewal notice (optional)</label><input type="file" id="policyFiles" accept=".pdf,image/*" multiple><div class="fhint">PDF or photo, up to 15 files (11 MB in total). It helps us compare like for like. Please do not upload card or bank details.</div><div class="flist" id="policyFilesList"></div></div>
+        <button class="btn btn-green btn-submit" id="submitBtn" type="button">Beat My Premium →</button>
+        <div class="form-error" id="formError">Something went wrong. Please email info@beatmypremium.com.au.</div>
+        <p class="form-fine">By submitting, you consent to Beat My Premium contacting you about your enquiry and handling your details and any documents you upload in line with our Privacy Policy.</p>
+      </div>
+      <div class="form-success" id="formSuccess">
+        <div style="color:var(--green)"><svg viewBox="0 0 24 24" width="52" height="52" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.6 2.6L16 9.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h4>Challenge Accepted!</h4>
+        <p>A broker will review your details and come back with a better quote — or an honest answer — within one business day. For urgent cover email <strong>info@beatmypremium.com.au</strong> with URGENT in the subject line.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="mmodal" id="msgModal" role="dialog" aria-modal="true" aria-labelledby="msgTitle">
+  <div class="mbox">
+    <button type="button" class="mclose" id="msgClose" aria-label="Close">&times;</button>
+    <div id="msgContent">
+      <h3 id="msgTitle">Send us a message</h3>
+      <div class="msub">Write to us as you would in an email and attach your policies or renewal notices. We need your mobile number so we can call you back.</div>
+      <div class="form-row">
+        <div class="fg"><label for="mFirst">First Name *</label><input type="text" id="mFirst" autocomplete="given-name"></div>
+        <div class="fg"><label for="mLast">Last Name *</label><input type="text" id="mLast" autocomplete="family-name"></div>
+      </div>
+      <div class="form-row">
+        <div class="fg"><label for="mPhone">Mobile *</label><input type="tel" id="mPhone" placeholder="0412 345 678" autocomplete="tel"></div>
+        <div class="fg"><label for="mEmail">Email *</label><input type="email" id="mEmail" placeholder="you@email.com.au" autocomplete="email"></div>
+      </div>
+      <div class="fg"><label for="mTime">Best time to call</label><select id="mTime"><option>Any time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></div>
+      <div class="fg"><label for="mMessage">Your message *</label><textarea id="mMessage" placeholder="e.g. I have 3 home and 2 car insurance policies attached. Can you try to beat them? I also have a few personal insurances to look at."></textarea></div>
+      <div class="fg"><label for="mFiles">Attach policies or renewal notices (optional)</label><input type="file" id="mFiles" accept=".pdf,image/*" multiple><div class="fhint">PDF or photo, up to 15 files (11 MB in total). Please do not send card or bank details.</div><div class="flist" id="mFilesList"></div></div>
+      <div class="mhp" aria-hidden="true"><label for="mWebsite">Website</label><input type="text" id="mWebsite" tabindex="-1" autocomplete="off"></div>
+      <button class="btn btn-green btn-submit" id="msgSend" type="button">Send message →</button>
+      <div class="form-error" id="msgError"></div>
+      <p class="form-fine">By sending, you consent to Beat My Premium contacting you about your enquiry and handling your details and any documents you attach in line with our Privacy Policy.</p>
+    </div>
+    <div class="form-success" id="msgSuccess">
+      <div style="color:var(--green)"><svg viewBox="0 0 24 24" width="52" height="52" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.6 2.6L16 9.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <h4>Message received</h4>
+      <p id="msgSuccessText">Thanks. We have your message and any documents, and one of our team will call you within one business day.</p>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-comp">
+    <strong>Important Information:</strong> Beat My Premium is a trading name of Layden Insurance, an Authorised Representative of United Insurance Group Pty Ltd (AFSL 327131). This website provides general information only and does not constitute financial product advice. Insurance products are subject to the relevant PDS, terms and conditions, exclusions, and limits. Always read the Financial Services Guide before purchasing. We act as a broker and do not underwrite insurance products. <strong>Asset Finance:</strong> Asset finance referrals are provided by Lendhouse under their applicable credit licence. Beat My Premium and Layden Insurance do not hold a credit licence and do not provide credit advice. Lendhouse terms and conditions apply. <strong>Complaints:</strong> If you have a complaint, contact us first at <a href="mailto:info@beatmypremium.com.au">info@beatmypremium.com.au</a> and we will work to resolve it. If you are not satisfied with the outcome, you may refer your complaint to the Australian Financial Complaints Authority (AFCA) at afca.org.au or 1800 931 678.
+  </div>
+  <div class="foot-main">
+    <div class="foot-brand">
+      <a href="#" class="brand" aria-label="Beat My Premium">
+        <span class="brand-mark"><svg viewBox="0 0 48 48" width="38" height="38" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 10l14 10 14-10" stroke="#ffffff" stroke-width="5"/><path d="M10 21l14 10 14-10" stroke="#F2B13B" stroke-width="5"/><path d="M10 32l14 10 14-10" stroke="#F2B13B" stroke-width="5" opacity=".45"/></svg></span>
+        <span class="brand-text"><span class="brand-name" style="color:#fff">Beat My <em style="color:#F2B13B">Premium</em></span><br><span class="brand-tag" style="color:#8FA3C4">Insurance Price Beaters</span></span>
+      </a>
+      <p>Australia's insurance price beaters. We shop the market so you don't have to — and we find you a better deal or tell you why you can't.</p>
+    </div>
+    <div>
+      <h4>Products</h4>
+      <ul>
+        <li><a href="#car">Car Insurance</a></li>
+        <li><a href="#business">Business Insurance</a></li>
+        <li><a href="#retail">Retail Insurance</a></li>
+        <li><a href="#liability">Public &amp; Liability</a></li>
+        <li><a href="#pi">Prof. Indemnity</a></li>
+        <li><a href="#truck">Truck Insurance</a></li>
+        <li><a href="#construction">Construction</a></li>
+        <li><a href="#asset-finance">Asset Finance</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>More Products</h4>
+      <ul>
+        <li><a href="#buyers-agent">Buyers Agent</a></li>
+        <li><a href="#sports-club">Sports Club</a></li>
+        <li><a href="#medical">Medical Centre</a></li>
+        <li><a href="#truck-repairer">Truck Repairer</a></li>
+        <li><a href="https://www.mydriveshield.com.au" target="_blank" rel="noopener">MyDriveShield (Warranty)</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#how">How It Works</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#quote">Get a Quote</a></li>
+        <li><a href="https://laydeninsurance.com.au/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a></li>
+        <li><a href="https://laydeninsurance.com.au/wp-content/uploads/2024/06/fsg-layden.pdf" target="_blank" rel="noopener">FSG</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <div>© 2026 Beat My Premium · A trading name of Layden Insurance · Authorised Representative of United Insurance Group Pty Ltd, AFSL 327131.</div>
+    <div><a href="https://laydeninsurance.com.au/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a> · <a href="https://laydeninsurance.com.au/wp-content/uploads/2024/06/fsg-layden.pdf" target="_blank" rel="noopener">FSG</a></div>
+  </div>
+</footer>
+
+<script>
+  const N8N_LEAD = 'https://layden.app.n8n.cloud/webhook/bmp-quote-lead';
+
+  // Mobile nav
+  const nav = document.getElementById('nav');
+  const mobileToggle = document.getElementById('mobileToggle');
+  mobileToggle.addEventListener('click', () => nav.classList.toggle('open'));
+  document.querySelectorAll('#navLinks a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!wasOpen) item.classList.add('open');
+    });
+  });
+
+  // Hero quote-starter
+  document.getElementById('qs-go').addEventListener('click', () => {
+    const v = document.getElementById('qs-type').value;
+    if (v) {
+      const sel = document.getElementById('productType');
+      for (let opt of sel.options) { if (opt.text === v) { sel.value = opt.value || opt.text; break; } }
+    }
+    document.getElementById('quote').scrollIntoView({ behavior: 'smooth' });
+  });
+
+  // Asset tiles pre-fill
+  document.querySelectorAll('.asset[data-product]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      const sel = document.getElementById('productType');
+      for (let opt of sel.options) { if (opt.text === a.dataset.product) { sel.value = opt.value || opt.text; break; } }
+      document.getElementById('quote').scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  // Product CTA pre-fill
+  document.querySelectorAll('.p-cta[data-product]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      const product = a.dataset.product;
+      const sel = document.getElementById('productType');
+      for (let opt of sel.options) {
+        if (opt.text === product) { sel.value = opt.value || opt.text; break; }
+      }
+      document.getElementById('quote').scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  // Policy document upload: images are resized in the browser, PDFs sent as-is
+  const MAX_FILES = 15, MAX_PDF = 6 * 1024 * 1024, MAX_TOTAL = 11 * 1024 * 1024;
+  const policyInput = document.getElementById('policyFiles');
+  policyInput.addEventListener('change', () => {
+    const fs = Array.from(policyInput.files || []);
+    document.getElementById('policyFilesList').textContent = fs.length ? fs.length + ' file' + (fs.length > 1 ? 's' : '') + ' selected: ' + fs.map(f => f.name).join(', ') : '';
+  });
+  function readAsDataURL(file){ return new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = () => rej(new Error('read')); r.readAsDataURL(file); }); }
+  async function shrinkImage(file){
+    const url = await readAsDataURL(file);
+    const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = () => rej(new Error('img')); i.src = url; });
+    const scale = Math.min(1, 2000 / Math.max(img.width, img.height));
+    const c = document.createElement('canvas'); c.width = Math.round(img.width * scale); c.height = Math.round(img.height * scale);
+    c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+    return { name: file.name.replace(/\.[^.]+$/, '') + '.jpg', type: 'image/jpeg', data: c.toDataURL('image/jpeg', 0.85).split(',')[1] };
+  }
+  async function collectFiles(input){
+    const fs = Array.from(((input || policyInput).files) || []);
+    if (fs.length > MAX_FILES) throw new Error('Please upload up to ' + MAX_FILES + ' files.');
+    const out = []; let total = 0;
+    for (const f of fs) {
+      let item;
+      if (/^image\//.test(f.type)) { try { item = await shrinkImage(f); } catch (e) { throw new Error('We could not read ' + f.name + '. Please try a PDF or a different photo.'); } }
+      else if (f.type === 'application/pdf' || /\.pdf$/i.test(f.name)) {
+        if (f.size > MAX_PDF) throw new Error(f.name + ' is larger than 6 MB. Please email it to info@beatmypremium.com.au instead.');
+        item = { name: f.name, type: 'application/pdf', data: (await readAsDataURL(f)).split(',')[1] };
+      } else throw new Error(f.name + ' is not a PDF or photo.');
+      total += item.data.length * 0.75;
+      out.push(item);
+    }
+    if (total > MAX_TOTAL) throw new Error('Your files are too large together. Please send the largest ones in a second message, or email them to info@beatmypremium.com.au.');
+    return out;
+  }
+
+  // Form submit
+  document.getElementById('submitBtn').addEventListener('click', async () => {
+    const firstName      = document.getElementById('firstName').value.trim();
+    const lastName       = document.getElementById('lastName').value.trim();
+    const email          = document.getElementById('email').value.trim();
+    const phone          = document.getElementById('phone').value.trim();
+    const company        = document.getElementById('company').value.trim();
+    const productType    = document.getElementById('productType').value;
+    const currentPremium = document.getElementById('currentPremium').value.trim();
+    const message        = document.getElementById('message').value.trim();
+    const errEl          = document.getElementById('formError');
+
+    errEl.style.display = 'none';
+    if (!firstName || !lastName || !email || !phone || !productType) {
+      errEl.textContent = 'Please fill in all required fields.';
+      errEl.style.display = 'block'; return;
+    }
+    if (!/^(\+?61|0)[2-478]\d{8}$/.test(phone.replace(/[\s\-()]/g, ''))) {
+      errEl.textContent = 'Please enter a valid Australian phone number, e.g. 0412 345 678.';
+      errEl.style.display = 'block'; return;
+    }
+    let files = [];
+    try { files = await collectFiles(); } catch (e) { errEl.textContent = e.message; errEl.style.display = 'block'; return; }
+
+    const btn = document.getElementById('submitBtn');
+    btn.disabled = true; btn.textContent = files.length ? 'Uploading…' : 'Sending…';
+
+    try {
+      const resp = await fetch(N8N_LEAD, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          firstName, lastName, email, phone, company,
+          productType, currentPremium, message,
+          submittedAt: new Date().toISOString(),
+          source: 'beatmypremium-site',
+          attribution: bmpAttribution(),
+          files
+        })
+      });
+      if (!resp.ok) throw new Error('non-200');
+      bmpTrack('quote_request');
+      document.getElementById('formContent').style.display = 'none';
+      document.getElementById('formSuccess').style.display = 'block';
+    } catch {
+      errEl.textContent = 'Something went wrong. Please email info@beatmypremium.com.au.';
+      errEl.style.display = 'block';
+      btn.disabled = false; btn.textContent = 'Beat My Premium →';
+    }
+  });
+
+  // Send-us-a-message form (replaces the plain email link)
+  const msgModal = document.getElementById('msgModal');
+  const mFiles = document.getElementById('mFiles');
+  function openMsg(){ msgModal.classList.add('open'); document.body.classList.add('mlock'); setTimeout(() => document.getElementById('mFirst').focus(), 50); }
+  function closeMsg(){ msgModal.classList.remove('open'); document.body.classList.remove('mlock'); }
+  document.querySelectorAll('[data-open-msg]').forEach(b => b.addEventListener('click', openMsg));
+  document.getElementById('msgClose').addEventListener('click', closeMsg);
+  msgModal.addEventListener('click', e => { if (e.target === msgModal) closeMsg(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && msgModal.classList.contains('open')) closeMsg(); });
+  mFiles.addEventListener('change', () => {
+    const fs = Array.from(mFiles.files || []);
+    document.getElementById('mFilesList').textContent = fs.length ? fs.length + ' file' + (fs.length > 1 ? 's' : '') + ' attached: ' + fs.map(f => f.name).join(', ') : '';
+  });
+  document.getElementById('msgSend').addEventListener('click', async () => {
+    const v = id => document.getElementById(id).value.trim();
+    const err = document.getElementById('msgError');
+    err.style.display = 'none';
+    if (v('mWebsite')) return; // spam trap
+    const firstName = v('mFirst'), lastName = v('mLast'), phone = v('mPhone'), email = v('mEmail'), message = v('mMessage');
+    const fail = t => { err.textContent = t; err.style.display = 'block'; };
+    if (!firstName || !lastName || !phone || !email || !message) return fail('Please fill in your name, mobile, email and message.');
+    if (!/^(\+?61|0)[2-478]\d{8}$/.test(phone.replace(/[\s\-()]/g, ''))) return fail('Please enter a valid Australian phone number, e.g. 0412 345 678.');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return fail('Please enter a valid email address.');
+    let files = [];
+    try { files = await collectFiles(mFiles); } catch (e) { return fail(e.message); }
+    const btn = document.getElementById('msgSend');
+    btn.disabled = true; btn.textContent = files.length ? 'Uploading…' : 'Sending…';
+    try {
+      const resp = await fetch(N8N_LEAD, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ firstName, lastName, email, phone, company: '', productType: 'Website message', currentPremium: '',
+          message: message + '\n\nBest time to call: ' + v('mTime'), bestTime: v('mTime'),
+          submittedAt: new Date().toISOString(), source: 'bmp-message-form', attribution: bmpAttribution(), files })
+      });
+      if (!resp.ok) throw new Error('non-200');
+      bmpTrack('quote_request');
+      document.getElementById('msgContent').style.display = 'none';
+      document.getElementById('msgSuccessText').textContent = 'Thanks, ' + firstName + '. We have your message' + (files.length ? ' and ' + files.length + ' document' + (files.length > 1 ? 's' : '') : '') + ', and one of our team will call you within one business day.';
+      document.getElementById('msgSuccess').style.display = 'block';
+    } catch (e) {
+      fail('Something went wrong. Please try again, or email info@beatmypremium.com.au.');
+      btn.disabled = false; btn.textContent = 'Send message →';
+    }
+  });
+
+  // Email click conversion (secondary)
+  document.addEventListener('click', function(e){
+    var a = e.target.closest ? e.target.closest('a[href^="mailto:"]') : null;
+    if (a) bmpTrack('email_click');
+  });
+</script>
+</body>
+</html>

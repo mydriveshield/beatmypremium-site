@@ -1,0 +1,14 @@
+{
+  "_note": "Single source for every licensing disclosure. A licensee or entity change is an edit to this file, then: python3 tools/build.py",
+  "brand": "Beat My Premium",
+  "trading_as": "Layden Insurance",
+  "ar_entity": "Layden Advisory Pty Ltd",
+  "ar_number": "001309679",
+  "licensee": "United Insurance Group Pty Ltd",
+  "afsl": "327131",
+  "fsg_url": "https://laydeninsurance.com.au/wp-content/uploads/2024/06/fsg-layden.pdf",
+  "privacy_url": "https://laydeninsurance.com.au/privacy-policy/",
+  "complaints_email": "info@beatmypremium.com.au",
+  "finance_partner": "Lendhouse",
+  "year": "2026"
+}
