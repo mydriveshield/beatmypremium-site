@@ -38,4 +38,4 @@ python3 tools/build_pages.py
 
 writes `/<product>/index.html`, `/insurance/index.html` and `sitemap.xml`, then runs `tools/build.py` to stamp the disclosure partials. It stops if a page contains "cheapest", "guarantee", "beat any", "best price", "we will beat", "save $" or an em dash. Tracking for every page is in `partials/tracking.html`.
 
-Enquiry forms post to the n8n webhook `bmp-quote-lead` with the contact method the person chose and their consent (wording, time and page).
+Product page enquiry forms post to the n8n webhook `bmp-quote-lead-v3` (n8n workflow "BMP website lead v3"). The homepage form still posts to `bmp-quote-lead` (v2, handles document uploads) with the contact method the person chose and their consent (wording, time and page).
