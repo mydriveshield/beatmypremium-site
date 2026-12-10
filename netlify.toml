@@ -15,3 +15,15 @@
   to = "/404"
   status = 404
   force = true
+
+[[redirects]]
+  from = "/templates/*"
+  to = "/404"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/content/*"
+  to = "/404"
+  status = 404
+  force = true

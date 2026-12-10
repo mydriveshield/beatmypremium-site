@@ -27,3 +27,15 @@ A licensee or entity change is one edit to `site.json` and a rebuild. Never type
 ## Rules
 
 Nothing on the site may give personal advice, recommend a product or insurer, state a premium or promise a saving. No "cheapest", "guaranteed" or "beat any premium". Every public page is subject to licensee approval.
+
+## Product landing pages
+
+`content/products.json` holds the copy for each product page. `templates/` holds the page and enquiry form layout.
+
+```
+python3 tools/build_pages.py
+```
+
+writes `/<product>/index.html`, `/insurance/index.html` and `sitemap.xml`, then runs `tools/build.py` to stamp the disclosure partials. It stops if a page contains "cheapest", "guarantee", "beat any", "best price", "we will beat", "save $" or an em dash. Tracking for every page is in `partials/tracking.html`.
+
+Enquiry forms post to the n8n webhook `bmp-quote-lead` with the contact method the person chose and their consent (wording, time and page).

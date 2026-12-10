@@ -13,7 +13,7 @@ Outputs are committed, so Netlify serves the repo as-is with no build step.
 import json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SKIP = {"partials", "tools", ".git", "node_modules", "docs"}
+SKIP = {"partials", "tools", ".git", "node_modules", "docs", "templates"}
 SITE = json.loads((ROOT / "site.json").read_text(encoding="utf-8"))
 REGION = re.compile(r"(<!-- include:([\w-]+) -->)(.*?)(<!-- /include:\2 -->)", re.S)
 
