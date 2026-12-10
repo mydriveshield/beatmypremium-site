@@ -3,10 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/svg+xml" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 10l14 10 14-10" stroke="%230A1C33" stroke-width="5"/><path d="M10 21l14 10 14-10" stroke="%23D18E12" stroke-width="5"/><path d="M10 32l14 10 14-10" stroke="%23F2B13B" stroke-width="5" opacity=".55"/></svg>'>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/bmp-mark.png">
+<meta name="theme-color" content="#0A1C33">
 <title>Beat My Premium | Send us your renewal and we'll try to beat it</title>
 <meta name="description" content="Send us your current policy or renewal notice. An authorised representative approaches insurers and tries to beat your premium. Business, property and home insurance. No obligation.">
 <link rel="canonical" href="https://beatmypremium.com.au/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Beat My Premium">
+<meta property="og:locale" content="en_AU">
+<meta property="og:title" content="Beat My Premium | Send us your renewal and we'll try to beat it">
+<meta property="og:description" content="Send us your current policy or renewal notice. An authorised representative approaches insurers and tries to beat your premium. No obligation.">
+<meta property="og:url" content="https://beatmypremium.com.au/">
+<meta property="og:image" content="https://beatmypremium.com.au/img/og-bmp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://beatmypremium.com.au/img/og-bmp.png">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"InsuranceAgency","@id":"https://beatmypremium.com.au/#org","name":"Beat My Premium","url":"https://beatmypremium.com.au/","logo":"https://beatmypremium.com.au/bmp-mark.png","image":"https://beatmypremium.com.au/img/og-bmp.png","email":"quotes@beatmypremium.com.au","areaServed":{"@type":"Country","name":"Australia"},"description":"Send us your current policy or renewal notice. An authorised representative approaches insurers and tries to beat your premium. Business, property and home insurance. No obligation.","contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"quotes@beatmypremium.com.au","areaServed":"AU","availableLanguage":"English"}},{"@context":"https://schema.org","@type":"WebSite","name":"Beat My Premium","url":"https://beatmypremium.com.au/","publisher":{"@id":"https://beatmypremium.com.au/#org"}}]</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700" rel="stylesheet">
 <style>
@@ -218,6 +232,8 @@ footer{background:var(--navy);color:#B9C7DE;margin-top:88px}
 .consent{display:flex;gap:10px;align-items:flex-start;font-size:12.5px;line-height:1.5;margin:0 0 14px;color:var(--ink)}
 .consent input{margin-top:3px;flex:none}
 .pcard p a{color:var(--green-dark);font-weight:700}
+.mcta{display:none}
+@media(max-width:980px){.mcta{display:flex;align-items:center;justify-content:center;position:fixed;left:12px;right:12px;bottom:12px;z-index:90;background:linear-gradient(135deg,#F2B13B,#DD9712);color:var(--navy);font-weight:800;font-size:16px;text-decoration:none;border-radius:12px;padding:15px 18px;box-shadow:0 8px 24px rgba(10,28,51,.25);transition:opacity .2s,transform .2s}.mcta.off{opacity:0;transform:translateY(20px);pointer-events:none}footer{padding-bottom:84px}}
 </style>
 <!-- include:tracking --><!-- TRACKING: Beat My Premium Google Ads account 606-358-8984. LEAD_LABEL is the "BMP - Quote request" conversion action. -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18516205833"></script>
@@ -264,6 +280,8 @@ window.bmpTrack=function(name,p){try{gtag('event',name,p||{});if(name==='quote_r
           <a href="/landlord-insurance/">Landlord Insurance</a>
           <a href="/home-and-contents-insurance/">Home &amp; Contents</a>
           <a href="/strata-insurance/">Strata Insurance</a>
+          <a href="/medical-indemnity-insurance/">Medical &amp; Cosmetic Indemnity</a>
+          <a href="/scaffolding-insurance/">Scaffolding Insurance</a>
           <a href="/insurance/">All insurance</a>
           <a href="#car">Car Insurance</a>
           <a href="#retail">Retail Insurance</a>
@@ -695,6 +713,12 @@ window.bmpTrack=function(name,p){try{gtag('event',name,p||{});if(name==='quote_r
 </div>
 
 <!-- FOOTER -->
+<a class="mcta" href="#quote">Try to beat my premium</a>
+<script>
+(function(){var c=document.querySelector('.mcta'),q=document.getElementById('quote'),h=document.querySelector('.hero');if(!c)return;
+c.addEventListener('click',function(){if(window.bmpTrack)bmpTrack('cta_click',{location:'mobile_bar',page_path:location.pathname});});
+if('IntersectionObserver' in window){var vis={};var io=new IntersectionObserver(function(es){es.forEach(function(e){vis[e.target===q?'q':'h']=e.isIntersecting;});c.classList.toggle('off',!!(vis.q||vis.h));},{threshold:0.05});if(q)io.observe(q);if(h)io.observe(h);}})();
+</script>
 <footer>
   <!-- include:footer-disclosure --><div class="foot-comp">
     <strong>Important Information:</strong> Beat My Premium is a business name of Layden Advisory Pty Ltd (ABN 43 675 836 905), trading as Layden Insurance, Authorised Representative No. 001309679 of United Insurance Group Pty Ltd (AFSL 327131). This website provides general information only and does not constitute financial product advice. Insurance products are subject to the relevant PDS, terms and conditions, exclusions, and limits. Always read the <a href="https://laydeninsurance.com.au/wp-content/uploads/2024/06/fsg-layden.pdf" target="_blank" rel="noopener">Financial Services Guide</a> before purchasing. We act as a broker and do not underwrite insurance products. <strong>Asset Finance:</strong> Asset finance referrals are provided by Lendhouse under their applicable credit licence. Beat My Premium and Layden Insurance do not hold a credit licence and do not provide credit advice. Lendhouse terms and conditions apply. <strong>Complaints:</strong> If you have a complaint, contact us first at <a href="mailto:info@beatmypremium.com.au">info@beatmypremium.com.au</a> and we will work to resolve it. If you are not satisfied with the outcome, you may refer your complaint to the Australian Financial Complaints Authority (AFCA) at afca.org.au or 1800 931 678.
@@ -719,6 +743,8 @@ window.bmpTrack=function(name,p){try{gtag('event',name,p||{});if(name==='quote_r
         <li><a href="/landlord-insurance/">Landlord</a></li>
         <li><a href="/home-and-contents-insurance/">Home &amp; Contents</a></li>
         <li><a href="/strata-insurance/">Strata</a></li>
+        <li><a href="/medical-indemnity-insurance/">Medical &amp; Cosmetic Indemnity</a></li>
+        <li><a href="/scaffolding-insurance/">Scaffolding</a></li>
       </ul>
     </div>
     <div>
@@ -741,6 +767,8 @@ window.bmpTrack=function(name,p){try{gtag('event',name,p||{});if(name==='quote_r
         <li><a href="#why">Why Us</a></li>
         <li><a href="#faq">FAQ</a></li>
         <li><a href="#quote">Get a Quote</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="/complaints/">Complaints</a></li>
         <li><a href="https://laydeninsurance.com.au/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a></li>
         <li><!-- include:fsg-link --><a href="https://laydeninsurance.com.au/wp-content/uploads/2024/06/fsg-layden.pdf" target="_blank" rel="noopener">FSG</a><!-- /include:fsg-link --></li>
       </ul>
@@ -753,7 +781,7 @@ window.bmpTrack=function(name,p){try{gtag('event',name,p||{});if(name==='quote_r
 </footer>
 
 <script>
-  const N8N_LEAD = 'https://layden.app.n8n.cloud/webhook/bmp-quote-lead';
+  const N8N_LEAD = 'https://layden.app.n8n.cloud/webhook/bmp-quote-lead-v3';
 
   // Mobile nav
   const nav = document.getElementById('nav');
@@ -805,7 +833,7 @@ window.bmpTrack=function(name,p){try{gtag('event',name,p||{});if(name==='quote_r
   });
 
   // Policy document upload: images are resized in the browser, PDFs sent as-is
-  const MAX_FILES = 15, MAX_PDF = 6 * 1024 * 1024, MAX_TOTAL = 11 * 1024 * 1024;
+  const MAX_FILES = 15, MAX_PDF = 6 * 1024 * 1024, MAX_TOTAL = 8 * 1024 * 1024;
   const policyInput = document.getElementById('policyFiles');
   policyInput.addEventListener('change', () => {
     const fs = Array.from(policyInput.files || []);

@@ -24,6 +24,53 @@ def fill(tpl, ctx):
     if left: sys.exit(f"Unfilled placeholders: {sorted(set(left))}")
     return out
 
+def info_pages(products):
+    """Contact, complaints and 404. Licensee details come only from include regions."""
+    links = "".join(f'<li><a href="/{p["slug"]}/">{esc(p["nav"])}</a></li>' for p in products)
+    contact = f'''<div class="info-grid">
+<div class="info-card"><h2>Get a quote or review your renewal</h2><p>The fastest way is the enquiry form. Tell us what you have now and attach your schedule or renewal notice if you have it. An authorised representative replies within one business day by the method you choose.</p><p><a class="btn btn-amber" href="/#quote">Try to beat my premium</a></p></div>
+<div class="info-card"><h2>Email us</h2><p>New quotes and renewals: <a href="mailto:quotes@beatmypremium.com.au">quotes@beatmypremium.com.au</a></p><p>General questions: <a href="mailto:info@beatmypremium.com.au">info@beatmypremium.com.au</a></p><p class="note">Please do not email card or bank details.</p></div>
+<div class="info-card"><h2>Already insured through us?</h2><p>For a claim, call the insurer on the number in your policy schedule first, then email us at <a href="mailto:info@beatmypremium.com.au">info@beatmypremium.com.au</a> so we can help you with it.</p></div>
+<div class="info-card"><h2>Something not right?</h2><p>See our <a href="/complaints/">complaints process</a>. Making a complaint is free.</p></div>
+</div>
+<h2>Insurance we arrange</h2><ul class="related">{links}</ul>'''
+    complaints = '''<h2>1. Tell us first</h2>
+<p>If you are unhappy with our website, a quote, how we handled your enquiry or how we dealt with you, tell us. Most problems can be fixed quickly.</p>
+<ul><li>Email <a href="mailto:info@beatmypremium.com.au?subject=Complaint">info@beatmypremium.com.au</a> with "Complaint" in the subject</li></ul>
+<p>Please include your name, the type of insurance, what happened and what you would like us to do.</p>
+<h2>What we will do</h2>
+<ul><li>Acknowledge your complaint within one business day.</li><li>Look into it fairly and keep you updated.</li><li>Give you our response in writing within 30 calendar days. If we need longer, we will tell you why and when to expect it.</li></ul>
+<p>Making a complaint is free.</p>
+<h2>2. Our licensee</h2>
+<!-- include:complaints-licensee --><!-- /include:complaints-licensee -->
+<h2>3. If you are still not satisfied</h2>
+<p>You can take your complaint to the Australian Financial Complaints Authority (AFCA). AFCA provides fair and independent financial services complaint resolution that is free to consumers. Time limits may apply, so act promptly.</p>
+<ul><li>Website <a href="https://www.afca.org.au" target="_blank" rel="noopener">www.afca.org.au</a></li><li>Email <a href="mailto:info@afca.org.au">info@afca.org.au</a></li><li>Phone 1800 931 678 (free call)</li><li>Post: Australian Financial Complaints Authority, GPO Box 3, Melbourne VIC 3001</li></ul>
+<h2>4. Complaints about an insurer or a claim</h2>
+<p>If your complaint is about a claim decision or the policy itself, the insurer has its own complaints process, set out in the policy wording. We can help you put your complaint to the insurer.</p>
+<h2>5. Privacy complaints</h2>
+<p>See the <!-- include:privacy-link --><!-- /include:privacy-link -->. If you are not satisfied with the response, you can contact the Office of the Australian Information Commissioner at <a href="https://www.oaic.gov.au" target="_blank" rel="noopener">www.oaic.gov.au</a>.</p>'''
+    nf = f'''<p>Here are the pages most people are looking for.</p>
+<p><a class="btn btn-amber" href="/#quote">Try to beat my premium</a></p>
+<h2>Insurance we arrange</h2><ul class="related">{links}<li><a href="/insurance/">All insurance</a></li></ul>
+<p><a href="/contact/">Contact us</a> · <a href="/complaints/">Complaints</a></p>'''
+    return {
+        "contact": dict(crumb="Contact", eyebrow="Contact", h1="Contact Beat My Premium",
+                        lead="Send us your renewal, ask a question or get help with a policy you hold through us.",
+                        title="Contact Beat My Premium | Business and Home Insurance",
+                        meta="Contact Beat My Premium for business, property and home insurance quotes and renewals. Email quotes@beatmypremium.com.au or use the enquiry form.",
+                        body=contact),
+        "complaints": dict(crumb="Complaints", eyebrow="Complaints", h1="Complaints and dispute resolution",
+                           lead="How to raise a complaint, what we will do, and where to go if you are not satisfied.",
+                           title="Complaints and Dispute Resolution | Beat My Premium",
+                           meta="How to make a complaint to Beat My Premium, our response times, our licensee's complaints officer and the Australian Financial Complaints Authority (AFCA).",
+                           body=complaints),
+        "404": dict(crumb="Page not found", eyebrow="Page not found", h1="We couldn't find that page",
+                    lead="It may have moved.", title="Page not found | Beat My Premium",
+                    meta="This page could not be found.", body=nf),
+    }
+
+
 def main():
     products = json.loads(read("content/products.json"))
     by_slug = {p["slug"]: p for p in products}
@@ -37,13 +84,21 @@ def main():
     foot_p = "".join(link(p) for p in products if p["group"] == "property")
     shell = dict(version=version, nav_links=nav_links, footer_business=foot_b, footer_property=foot_p)
 
-    def write(slug, title, meta, body, jsonld, cta):
+    def mcta(href): return f'<a class="mcta" href="{href}">Try to beat my premium</a>'
+
+    def write(slug, title, meta, body, jsonld, cta, robots="", cta_href="#enquire", out=None):
         doc = fill(page_tpl, dict(shell, seo_title=esc(title), meta_description=esc(meta), slug=slug,
-                                  body=body, jsonld=json.dumps(jsonld, ensure_ascii=False), nav_cta=cta))
+                                  body=body, jsonld=json.dumps(jsonld, ensure_ascii=False), nav_cta=cta,
+                                  robots=("\n" + robots) if robots else "", mobile_cta=mcta(cta_href)))
+        if cta_href != "#enquire":
+            # no form on this page: header button goes to the homepage form
+            doc = doc.replace('href="#enquire" class="btn btn-amber btn-sm"', f'href="{cta_href}" class="btn btn-amber btn-sm"')
         for pat in BANNED:
             m = re.search(pat, doc, re.I)
             if m: sys.exit(f"{slug}: banned phrase '{m.group(0)}' found")
-        out = ROOT / slug / "index.html"
+        if out == "404.html":
+            doc = re.sub(r'<link rel="canonical"[^>]*>\n|<meta property="og:url"[^>]*>\n', "", doc)
+        out = ROOT / (out or (slug + "/index.html"))
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(doc, encoding="utf-8")
         print("wrote", out.relative_to(ROOT))
@@ -86,6 +141,10 @@ def main():
                 {"@type": "ListItem", "position": 3, "name": p["nav"], "item": f"{SITE}/{p['slug']}/"}]},
             {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faqs"]]},
+            {"@context": "https://schema.org", "@type": "Service", "name": p["nav"], "serviceType": p["product_type"],
+             "description": p["meta"], "url": f"{SITE}/{p['slug']}/",
+             "provider": {"@type": "InsuranceAgency", "name": "Beat My Premium", "url": SITE + "/"},
+             "areaServed": {"@type": "Country", "name": "Australia"}},
         ]
         write(p["slug"], p["seo_title"], p["meta"], body, jsonld, "Enquire")
 
@@ -103,12 +162,25 @@ def main():
         {"@type": "ListItem", "position": 2, "name": "Insurance", "item": SITE + "/insurance/"}]}
     write("insurance", "Business, Property and Home Insurance | Beat My Premium",
           "Business packs, public liability, professional indemnity, truck, commercial property, landlord, home, strata and trade insurance, reviewed by an authorised representative.",
-          hub_body.replace('href="#enquire"', 'href="/#quote"'), hub_ld, "Get a quote")
-    # the hub has no form: point its header button at the homepage form
-    hub = ROOT / "insurance" / "index.html"
-    hub.write_text(hub.read_text(encoding="utf-8").replace('href="#enquire" class="btn btn-amber btn-sm"', 'href="/#quote" class="btn btn-amber btn-sm"'), encoding="utf-8")
+          hub_body.replace('href="#enquire"', 'href="/#quote"'), hub_ld, "Get a quote", cta_href="/#quote")
 
-    urls = [""] + ["insurance"] + [p["slug"] for p in products]
+    # contact, complaints and 404 pages (same shell, no form)
+    for slug, page in info_pages(products).items():
+        crumbs = ('<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / '
+                  f'<span aria-current="page">{esc(page["crumb"])}</span></nav>') if slug != "404" else ""
+        body = (f'<section class="hero"><div class="wrap">{crumbs}<span class="eyebrow">{esc(page["eyebrow"])}</span>'
+                f'<h1>{esc(page["h1"])}</h1><p class="lead">{esc(page["lead"])}</p></div></section>'
+                f'<div class="wrap info">{page["body"]}{gaw}<p style="height:56px"></p></div>')
+        ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
+            {"@type": "ListItem", "position": 2, "name": page["crumb"], "item": f"{SITE}/{slug}/"}]}
+        if slug == "404":
+            write("404", page["title"], page["meta"], body, ld, "Get a quote", robots='<meta name="robots" content="noindex">',
+                  cta_href="/#quote", out="404.html")
+        else:
+            write(slug, page["title"], page["meta"], body, ld, "Get a quote", cta_href="/#quote")
+
+    urls = [""] + ["insurance"] + [p["slug"] for p in products] + ["contact", "complaints"]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"  <url><loc>{SITE}/{u + '/' if u else ''}</loc><lastmod>{datetime.date.today().isoformat()}</lastmod></url>\n" for u in urls) + "</urlset>\n"
     (ROOT / "sitemap.xml").write_text(sm, encoding="utf-8")

@@ -10,6 +10,7 @@
       <div class="row2"><label>Postcode *<input name="postcode" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" required></label><label>Renewal or start date<input name="renewalDate" type="date"></label></div>
       <label>Current annual premium (if known)<input name="currentPremium" inputmode="decimal" placeholder="e.g. 2400"></label>
       <label>{{message_label}}<textarea name="message" rows="4" placeholder="{{message_placeholder}}"></textarea></label>
+      <label>Upload your current schedule or renewal notice (optional)<input name="files" type="file" accept=".pdf,image/*" multiple class="enq-file"><span class="enq-hint">PDF or photo, up to 10 files. It lets us compare like for like.</span></label>
       <fieldset class="cm"><legend>How should we contact you? *</legend>
         <label class="inl"><input type="radio" name="contactMethod" value="Phone call" required> Phone call</label>
         <label class="inl"><input type="radio" name="contactMethod" value="Email"> Email</label>
@@ -19,7 +20,7 @@
       <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
       <p class="enq-err" role="alert" hidden></p>
       <button type="submit" class="btn btn-amber btn-block">Send my enquiry</button>
-      <p class="enq-docs">Got your renewal notice or schedule? Reply to our email with it attached, or send it to <a href="mailto:quotes@beatmypremium.com.au">quotes@beatmypremium.com.au</a>. Please do not send card or bank details.</p>
+      <p class="enq-docs">Documents too large to upload? Send them to <a href="mailto:quotes@beatmypremium.com.au">quotes@beatmypremium.com.au</a>. Please do not send card or bank details.</p>
     </form>
     <div class="enq-ok" hidden><h3>Thanks, we have your enquiry</h3><p>An authorised representative will review it and contact you within one business day by the method you chose.</p></div>
   </div>
