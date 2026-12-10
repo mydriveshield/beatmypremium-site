@@ -1,7 +1,7 @@
 // Beat My Premium product page enquiry form. Posts to the existing n8n lead webhook.
 // Automation only collects and acknowledges; a licensed broker gives any advice or quote.
 (function(){
-  var N8N_LEAD='https://layden.app.n8n.cloud/webhook/bmp-quote-lead';
+  var N8N_LEAD='https://layden.app.n8n.cloud/webhook/bmp-quote-lead-v3';
   function attribution(){var o={};try{['gclid','gbraid','wbraid','utm_source','utm_medium','utm_campaign','utm_term','utm_content'].forEach(function(k){var v=sessionStorage.getItem('bmp_'+k);if(v)o[k]=v;});}catch(e){}return o;}
   document.querySelectorAll('form.bmp-enquiry').forEach(function(f){
     var err=f.querySelector('.enq-err');
