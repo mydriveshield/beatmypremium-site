@@ -30,6 +30,30 @@
   force = true
 
 [[redirects]]
+  from = "https://beatmypremium.online/*"
+  to = "https://beatmypremium.com.au/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://beatmypremium.online/*"
+  to = "https://beatmypremium.com.au/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.beatmypremium.online/*"
+  to = "https://beatmypremium.com.au/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.beatmypremium.online/*"
+  to = "https://beatmypremium.com.au/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/partials/*"
   to = "/404"
   status = 404
