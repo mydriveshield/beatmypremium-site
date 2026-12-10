@@ -249,11 +249,103 @@
    "public-liability-insurance",
    "business-insurance",
    "commercial-property-insurance",
-   "landlord-insurance"
+   "medical-indemnity-insurance"
   ],
   "form_heading": "Get your PI reviewed",
   "msg": "What services do you provide?",
   "ph": "Your profession, fee income, limit required",
+  "company": true
+ },
+ {
+  "slug": "medical-indemnity-insurance",
+  "product_type": "Medical and Cosmetic Indemnity",
+  "nav": "Medical and cosmetic indemnity",
+  "group": "business",
+  "seo_title": "Medical Indemnity Insurance Quotes | Beat My Premium",
+  "meta": "Medical and cosmetic professional indemnity for doctors, surgeons, cosmetic injectors and clinics. Send us your renewal and we will try to beat your premium.",
+  "h1": "Medical and cosmetic indemnity insurance, reviewed by an authorised representative",
+  "lead": "Medical indemnity covers claims that your treatment, advice or procedure caused a patient harm or loss. Doctors, surgeons, cosmetic injectors and clinic owners can send us their current policy, and an authorised representative will approach insurers and try to beat the premium. No obligation.",
+  "ticks": [
+   "No obligation",
+   "Practitioners and clinics",
+   "Reply within one business day"
+  ],
+  "who": [
+   "Doctors, GPs and specialists in private practice",
+   "Surgeons, including cosmetic and procedural surgeons",
+   "Cosmetic nurses, injectors and dermal therapists",
+   "Cosmetic and skin clinics, day clinics and medical centres",
+   "Allied health practitioners who need PI for registration"
+  ],
+  "covers": [
+   [
+    "Civil liability claims",
+    "Claims alleging negligence or error in the treatment, advice or procedures you provide."
+   ],
+   [
+    "Legal defence costs",
+    "Costs of defending a covered claim, within the policy terms."
+   ],
+   [
+    "Disciplinary and inquiry costs",
+    "Some policies help with costs of regulator, tribunal or coroner matters. Check the wording."
+   ],
+   [
+    "Clinic and entity cover",
+    "Cover for the practice or clinic entity, which a practitioner's own policy may not include."
+   ],
+   [
+    "Public and products liability",
+    "Injury or property damage at your premises, and products you use or sell, often arranged alongside PI."
+   ]
+  ],
+  "cover_note": "Medical indemnity is written on a claims made basis and wording differs a lot between insurers, especially for cosmetic procedures. Cover depends on the insurer's assessment and the policy wording.",
+  "check": [
+   "That the policy meets your registration requirements for professional indemnity",
+   "Every procedure you perform is listed, including cosmetic and non-surgical treatments",
+   "Your retroactive date: changing insurer must not lose cover for past work",
+   "Whether the clinic entity and employed staff are covered, not only you",
+   "Run-off cover if you retire, sell or close the practice"
+  ],
+  "need": [
+   "Your current schedule or certificate, if you have it",
+   "Your profession, specialty and registration type",
+   "A list of procedures you perform, with rough annual volumes",
+   "Gross billings or fee income for the last year",
+   "Whether you need cover for a clinic entity, staff or contractors",
+   "Claims, complaints or incidents that could lead to a claim"
+  ],
+  "faqs": [
+   [
+    "Do I need medical indemnity to be registered?",
+    "Registered health practitioners must have appropriate professional indemnity arrangements in place. Our team will check your cover lines up with your registration requirements, but your board's standard is the final word."
+   ],
+   [
+    "Does it cover cosmetic procedures?",
+    "It depends on the insurer and the procedure. Some policies exclude or limit certain cosmetic procedures, so we ask for your full procedure list before we approach insurers."
+   ],
+   [
+    "Does my own policy cover my clinic?",
+    "Not always. A practitioner's policy often covers the individual only. A clinic or practice entity usually needs its own cover."
+   ],
+   [
+    "Can I change insurer without losing cover for past work?",
+    "Usually, if the new insurer agrees to your existing retroactive date. We check this before anything is placed."
+   ],
+   [
+    "Will you definitely beat my current premium?",
+    "We will try. If we cannot, we will tell you. You are under no obligation."
+   ]
+  ],
+  "related": [
+   "professional-indemnity-insurance",
+   "public-liability-insurance",
+   "business-insurance",
+   "commercial-property-insurance"
+  ],
+  "form_heading": "Get your medical indemnity reviewed",
+  "msg": "What do you do, and which procedures?",
+  "ph": "Specialty, procedures, billings, clinic or individual",
   "company": true
  },
  {
@@ -778,11 +870,102 @@
    "public-liability-insurance",
    "truck-insurance",
    "business-insurance",
-   "professional-indemnity-insurance"
+   "scaffolding-insurance"
   ],
   "form_heading": "Get your trade insurance reviewed",
   "msg": "What is your trade?",
   "ph": "Trade, turnover, limit required, tools value",
+  "company": true
+ },
+ {
+  "slug": "scaffolding-insurance",
+  "product_type": "Scaffolding Insurance",
+  "nav": "Scaffolding insurance",
+  "group": "business",
+  "seo_title": "Scaffolding Insurance Quotes | Beat My Premium",
+  "meta": "Scaffolding insurance for erectors, hire companies and contractors: liability, contract works and equipment. Send us your renewal and we will try to beat it.",
+  "h1": "Scaffolding insurance, reviewed by an authorised representative",
+  "lead": "Scaffolding businesses carry risks many insurers limit or exclude, like work at height and scaffold left on site. Send us your current policy and an authorised representative will approach insurers that write scaffolding and try to beat your premium. No obligation.",
+  "ticks": [
+   "No obligation",
+   "Erectors and hire companies",
+   "Reply within one business day"
+  ],
+  "who": [
+   "Scaffolding erectors and dismantlers",
+   "Scaffold hire companies, with or without erection",
+   "Builders and trades who put up their own scaffold",
+   "Suspended and mobile scaffold operators"
+  ],
+  "covers": [
+   [
+    "Public liability",
+    "Injury or property damage to others caused by your work, including scaffold left standing on site, within the policy terms."
+   ],
+   [
+    "Products liability",
+    "Claims arising from scaffold equipment you hire out or supply."
+   ],
+   [
+    "Contract works",
+    "Damage to the scaffold or works during a contract, where the contract requires it."
+   ],
+   [
+    "Tools and equipment",
+    "Theft or damage to scaffold, tools and plant on site, in storage or in transit."
+   ],
+   [
+    "Vehicles",
+    "Trucks and utes that carry scaffold, arranged as commercial motor cover."
+   ]
+  ],
+  "cover_note": "Many standard trade policies limit work at height or exclude scaffolding altogether. Cover depends on the insurer's assessment and the policy wording.",
+  "check": [
+   "Height limits or exclusions in your public liability wording",
+   "Whether scaffold left standing after you leave site is covered",
+   "Cover for equipment on hire to others, not only your own jobs",
+   "The public liability limit your head contractors require",
+   "Principal's indemnity and waiver of subrogation if contracts ask for them"
+  ],
+  "need": [
+   "Your current schedule, if you have one",
+   "What you do: erect and dismantle, hire, or both",
+   "Annual turnover and wages, and work split by type",
+   "Maximum working height and typical job types",
+   "Value of scaffold stock, tools and plant",
+   "Claims history for the last five years"
+  ],
+  "faqs": [
+   [
+    "Is my normal trades policy enough for scaffolding?",
+    "Often not. Many trade policies limit work above a set height or exclude scaffolding. Send us your schedule and wording and we will check."
+   ],
+   [
+    "What limit do I need?",
+    "It depends on your contracts. Head contractors usually set a minimum public liability limit, so check your contracts before you renew."
+   ],
+   [
+    "Do you cover scaffold hire as well as erection?",
+    "We can approach insurers for both. Hire-only businesses need products liability and cover for equipment while it is on hire."
+   ],
+   [
+    "Is workers compensation included?",
+    "No. Workers compensation is arranged through your state scheme. We can look at your other business covers."
+   ],
+   [
+    "Will you definitely beat my current premium?",
+    "We will try. If we cannot, we will tell you. You are under no obligation."
+   ]
+  ],
+  "related": [
+   "builders-trades-insurance",
+   "public-liability-insurance",
+   "truck-insurance",
+   "business-insurance"
+  ],
+  "form_heading": "Get your scaffolding cover reviewed",
+  "msg": "What scaffolding work do you do?",
+  "ph": "Erect, hire or both, max height, turnover",
   "company": true
  }
 ]
