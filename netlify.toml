@@ -4,6 +4,31 @@
   publish = "."
   command = ""
 
+# Other Beat My Premium domains: 301 to the primary .com.au site (added 10/12/2026).
+[[redirects]]
+  from = "https://beatmypremium.com/*"
+  to = "https://beatmypremium.com.au/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.beatmypremium.com/*"
+  to = "https://beatmypremium.com.au/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://beatmypremium.com/*"
+  to = "https://beatmypremium.com.au/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.beatmypremium.com/*"
+  to = "https://beatmypremium.com.au/:splat"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/partials/*"
   to = "/404"
